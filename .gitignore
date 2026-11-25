@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+/.venv
+my_model*/
+results/
+/results
+*.games.jsonl
+submission.enc
+data2
+checkpoints
+datasets
+logs
+.env
